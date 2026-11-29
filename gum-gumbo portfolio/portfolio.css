@@ -238,7 +238,7 @@
 .portfolio-header.is-dark .language-switcher select{border-color:#ffffff2b;color:#ecece8;background:#171819}
 .header-cta b{font-weight:600}
 @media(max-width:620px){
-  .portfolio-nav .language-switcher{justify-content:space-between;margin:8px 0 0;padding-top:10px;border-top:1px solid #1b1d2010;font-size:9px}
+  .portfolio-nav .language-switcher{justify-content:space-between;margin:8px 0 0;padding-top:10px;border-top:1px solid #1b1d2010;font-size:12px}
   .portfolio-nav .language-switcher select{min-width:76px;min-height:44px;padding-inline:12px;font-size:12px}
   .portfolio-header.is-dark .portfolio-nav .language-switcher{border-color:#ffffff16}
 }
