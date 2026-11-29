@@ -232,7 +232,7 @@
 
 /* Language picker stays part of the existing header navigation. */
 .portfolio-brand>span:last-child>b{font:inherit;letter-spacing:inherit}
-.language-switcher{display:inline-flex;align-items:center;gap:7px;margin-left:4px;color:#62646a;font:500 11px/1.2 var(--mono);letter-spacing:.04em}
+.language-switcher{display:inline-flex;align-items:center;gap:7px;margin-left:4px;color:#62646a;font:500 14px/1.2 var(--mono);letter-spacing:.02em}
 .language-switcher select{min-width:62px;min-height:40px;padding:0 9px;border:1px solid #d7d5ce;border-radius:4px;background:transparent;color:var(--ink);font:600 10px/1 var(--display);cursor:pointer}
 .portfolio-header.is-dark .language-switcher{color:#b5b5b4}
 .portfolio-header.is-dark .language-switcher select{border-color:#ffffff2b;color:#ecece8;background:#171819}
