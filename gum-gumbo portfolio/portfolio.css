@@ -230,6 +230,19 @@
 :where(a,button,[tabindex]):focus-visible{outline:2px solid #817ba9;outline-offset:3px}
 @media(max-width:620px){.film-card{--card-inset:9px;padding:var(--card-inset)}}
 
+/* Language picker stays part of the existing header navigation. */
+.portfolio-brand>span:last-child>b{font:inherit;letter-spacing:inherit}
+.language-switcher{display:inline-flex;align-items:center;gap:7px;margin-left:4px;color:#777a7c;font:500 8px/1 var(--mono);letter-spacing:.08em}
+.language-switcher select{min-width:62px;min-height:40px;padding:0 9px;border:1px solid #d7d5ce;border-radius:4px;background:transparent;color:var(--ink);font:600 10px/1 var(--display);cursor:pointer}
+.portfolio-header.is-dark .language-switcher{color:#b5b5b4}
+.portfolio-header.is-dark .language-switcher select{border-color:#ffffff2b;color:#ecece8;background:#171819}
+.header-cta b{font-weight:600}
+@media(max-width:620px){
+  .portfolio-nav .language-switcher{justify-content:space-between;margin:8px 0 0;padding-top:10px;border-top:1px solid #1b1d2010;font-size:9px}
+  .portfolio-nav .language-switcher select{min-width:76px;min-height:44px;padding-inline:12px;font-size:12px}
+  .portfolio-header.is-dark .portfolio-nav .language-switcher{border-color:#ffffff16}
+}
+
 /* Improve readability of supporting copy across the portfolio. */
 .film-intro .eyebrow{color:#55565b}
 .intro-content>p:not(.eyebrow){color:#55565b;font-size:16px}
